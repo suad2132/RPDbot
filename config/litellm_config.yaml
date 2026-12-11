@@ -1,0 +1,21 @@
+# Конфигурация моделей. Приложение обращается к моделям по ИМЕНАМ-псевдонимам.
+# Чтобы сменить модель, измените параметр `model`, код менять не нужно.
+
+model_list:
+  # Чат-модель (облако Groq): формирует ответ по найденным фрагментам.
+  - model_name: chat-model
+    litellm_params:
+      model: groq/openai/gpt-oss-120b
+      api_key: os.environ/GROQ_API_KEY
+      reasoning_effort: low
+      max_tokens: 1500
+      timeout: 60
+
+  # Эмбеддинги: превращают текст в вектор. Локально через Ollama.
+  - model_name: embedding-model
+    litellm_params:
+      model: ollama/bge-m3
+      api_base: os.environ/OLLAMA_API_BASE
+
+router_settings:
+  num_retries: 1

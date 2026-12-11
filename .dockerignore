@@ -1,0 +1,15 @@
+.git
+.github
+.env
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+vector_db
+reports
+*.zip
+source
+knowledge_base
+docs
+tools
+tests

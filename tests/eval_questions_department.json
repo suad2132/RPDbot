@@ -1,0 +1,296 @@
+[
+ {
+  "id": 101,
+  "category": "подтверждение",
+  "audience": "department",
+  "question": "Как кафедре подтвердить РПД?",
+  "reference_answer": "В статусе «Подготовлена» нажать «Подтвердить», в окне указать номер протокола и дату, при необходимости прикрепить PDF-протокол и нажать синюю кнопку с галочкой.",
+  "expected_file": "dep_05_surpd_department_actions.md",
+  "expected_section": "",
+  "expected_pages": [
+   14,
+   15
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "подтвердить",
+   "протокол"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 102,
+  "category": "подтверждение",
+  "audience": "department",
+  "question": "Какие поля нужно заполнить при подтверждении РПД на кафедре?",
+  "reference_answer": "Номер протокола и дату; файл протокола в формате PDF прикрепляется при необходимости (иконка скрепки).",
+  "expected_file": "dep_05_surpd_department_actions.md",
+  "expected_section": "",
+  "expected_pages": [
+   14,
+   15
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "номер протокола",
+   "дат"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 103,
+  "category": "возврат",
+  "audience": "department",
+  "question": "Как вернуть РПД автору на доработку?",
+  "reference_answer": "Нажать «Вернуть», в открывшемся окне написать комментарий с ошибками и подтвердить; РПД вернётся автору.",
+  "expected_file": "dep_05_surpd_department_actions.md",
+  "expected_section": "",
+  "expected_pages": [
+   14,
+   16
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "вернуть",
+   "комментар"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 104,
+  "category": "снятие подписи",
+  "audience": "department",
+  "question": "Как снять подпись кафедры с РПД?",
+  "reference_answer": "Нажать «Отклонить», в окне протокола нажать кнопку с иконкой «Корзина», затем в окне подтверждения нажать «Да».",
+  "expected_file": "dep_05_surpd_department_actions.md",
+  "expected_section": "",
+  "expected_pages": [
+   15,
+   16
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "корзин",
+   "да"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 105,
+  "category": "статусы",
+  "audience": "department",
+  "question": "Когда кафедра может редактировать РПД?",
+  "reference_answer": "Только в статусах «Подготовлена» и «Проверена» (таблица 1).",
+  "expected_file": "dep_05_surpd_department_actions.md",
+  "expected_section": "",
+  "expected_pages": [
+   13
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "подготовлена",
+   "проверена"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 106,
+  "category": "создание РПД",
+  "audience": "department",
+  "question": "Как кафедре создать новую РПД?",
+  "reference_answer": "После того как УОП подгрузит дисциплину в УМР: нажать «Создать РПД», выбрать шаблон, учебный план и дисциплину, нажать «Дальше к заполнению», выбрать авторов и нажать «Сохранить».",
+  "expected_file": "dep_06_surpd_filters_and_create.md",
+  "expected_section": "",
+  "expected_pages": [
+   20,
+   21
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "создать рпд",
+   "шаблон"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 107,
+  "category": "создание РПД",
+  "audience": "department",
+  "question": "Какие шаблоны РПД доступны при создании?",
+  "reference_answer": "Три шаблона: заочный, очный и очно-заочный.",
+  "expected_file": "dep_06_surpd_filters_and_create.md",
+  "expected_section": "",
+  "expected_pages": [
+   20
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "заоч",
+   "очн"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 108,
+  "category": "создание РПД",
+  "audience": "department",
+  "question": "Как выбрать авторов РПД при создании?",
+  "reference_answer": "Выбрать одного или нескольких авторов (можно воспользоваться поиском в списке), затем нажать «Сохранить»: РПД перейдёт в статус «В работе».",
+  "expected_file": "dep_06_surpd_filters_and_create.md",
+  "expected_section": "",
+  "expected_pages": [
+   21
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "автор",
+   "сохранить"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 109,
+  "category": "архив",
+  "audience": "department",
+  "question": "Что означает статус «Подгружена» в архиве?",
+  "reference_answer": "Дисциплина уже подгружена в план УМР и готова к созданию РПД; она отображается в списке в системе разработки РПД.",
+  "expected_file": "dep_08_archive.md",
+  "expected_section": "",
+  "expected_pages": [
+   25
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "подгружена",
+   "умр"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 110,
+  "category": "УМР Каф",
+  "audience": "department",
+  "question": "Как скачать таблицу дисциплин кафедры в Excel?",
+  "reference_answer": "Во вкладке «УМР Каф» нажать кнопку «Скачать» справа вверху: система сформирует и скачает файл .xlsx со всей таблицей.",
+  "expected_file": "dep_10_umr_kafedra.md",
+  "expected_section": "",
+  "expected_pages": [
+   31
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "скачать",
+   "excel"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 111,
+  "category": "фильтры",
+  "audience": "department",
+  "question": "Как найти РПД определённого преподавателя во вкладке «СУРПД»?",
+  "reference_answer": "Использовать фильтр «Авторы» в блоке «Отфильтровать по:»: ввести инициалы преподавателя.",
+  "expected_file": "dep_06_surpd_filters_and_create.md",
+  "expected_section": "",
+  "expected_pages": [
+   19
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "автор"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 112,
+  "category": "статусы",
+  "audience": "department",
+  "question": "Можно ли кафедре скачать РПД со статусом «Отклонена»?",
+  "reference_answer": "Нет, скачивание доступно только для статуса «Подтверждена».",
+  "expected_file": "dep_05_surpd_department_actions.md",
+  "expected_section": "",
+  "expected_pages": [
+   13
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "подтвержден"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 113,
+  "category": "маршрут",
+  "audience": "department",
+  "question": "Кто ставит финальную подпись на РПД после заместителя проректора?",
+  "reference_answer": "Проректор; после его подписи статус меняется на «Подтверждена», и документ публикуется.",
+  "expected_file": "dep_04_surpd_route_cards_statuses.md",
+  "expected_section": "",
+  "expected_pages": [
+   10
+  ],
+  "criteria": [
+   "Ответ соответствует эталону",
+   "Указана страница руководства для кафедры"
+  ],
+  "must_include": [
+   "проректор",
+   "подтверждена"
+  ],
+  "type": "in_kb"
+ },
+ {
+  "id": 114,
+  "category": "нет в базе",
+  "audience": "department",
+  "question": "Как кафедре продлить срок согласования РПД?",
+  "reference_answer": "В руководстве для кафедры сроков согласования нет. Бот должен сообщить, что информации нет.",
+  "expected_file": "",
+  "expected_section": "",
+  "expected_pages": [],
+  "criteria": [
+   "Бот говорит, что информации нет",
+   "Не выдумывает сроки"
+  ],
+  "must_include": [
+   "нет информации"
+  ],
+  "type": "not_in_kb"
+ }
+]

@@ -1,0 +1,15 @@
+# --- секреты ---
+.env
+# --- окружение и кэши ---
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# --- генерируемое ---
+vector_db/
+reports/
+*.zip
+# --- внутренние документы университета: в репозиторий не попадают ---
+source/
+knowledge_base/*
+!knowledge_base/README.md

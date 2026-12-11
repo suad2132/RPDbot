@@ -1,0 +1,43 @@
+# Запуск всего проекта одной командой:  docker compose up --build
+# Нужны: Docker Desktop, файл .env с GROQ_API_KEY, папка knowledge_base/ с руководствами.
+services:
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - ollama_data:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    restart: unless-stopped
+
+  # одноразовая задача: скачать модель эмбеддингов (при повторных запусках уже скачана)
+  ollama-pull:
+    image: ollama/ollama:latest
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["ollama", "pull", "bge-m3"]
+    restart: "no"
+
+  bot:
+    build: .
+    depends_on:
+      ollama-pull:
+        condition: service_completed_successfully
+    env_file: .env
+    environment:
+      OLLAMA_API_BASE: http://ollama:11434   # внутри Docker Ollama доступен по имени сервиса
+    volumes:
+      - ./knowledge_base:/app/knowledge_base:ro   # внутренние документы остаются на вашем компьютере
+      - vector_db:/app/vector_db                   # индекс сохраняется между запусками
+    ports:
+      - "127.0.0.1:8000:8000"   # открывается только на этом компьютере: http://127.0.0.1:8000
+    restart: unless-stopped
+
+volumes:
+  ollama_data:
+  vector_db:

@@ -1,0 +1,20 @@
+# Настройки приложения (не секретные). Ключи хранятся в .env.
+knowledge_base_dir: knowledge_base   # папка с Markdown-документами
+vector_db_dir: vector_db             # где ChromaDB хранит индекс
+collection: rpd_kb                   # имя коллекции в ChromaDB
+system_prompt_file: SYSTEM_PROMPT.md
+
+retrieval:
+  top_k: 5          # сколько фрагментов передаём в модель
+  min_score: 0.35   # ниже этого сходства фрагмент считаем нерелевантным.
+                    # Порог нужно откалибровать на ваших данных: python scripts/run_eval.py
+
+chat:
+  history_turns: 3  # сколько последних пар «вопрос-ответ» помнит чат
+
+# Роли пользователей и какие руководства им доступны (значение audience в метаданных документа).
+# Преподаватель видит только своё руководство; сотрудник кафедры видит оба.
+roles:
+  teacher: [teacher]
+  department: [teacher, department]
+default_role: teacher   # роль по умолчанию: наименьшие права
