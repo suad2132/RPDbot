@@ -40,7 +40,7 @@ def main() -> None:
 
     cfg = load_config()
     kb = Path(cfg["knowledge_base_dir"])
-    if not any(kb.glob("*.md")):
+    if not any(p.name.lower() != "readme.md" and not p.name.startswith("_") for p in kb.glob("*.md")):
         raise SystemExit(
             "В папке knowledge_base нет файлов .md. Положите туда руководства (см. knowledge_base/README.md) "
             "и перезапустите: docker compose up"

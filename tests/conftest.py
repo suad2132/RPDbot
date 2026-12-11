@@ -8,8 +8,13 @@ KB = Path(__file__).resolve().parents[1] / "knowledge_base"
 NEEDS_KB_FILES = {"test_chunking.py", "test_web.py"}
 
 
+def _has_guides() -> bool:
+    """Есть ли в knowledge_base настоящие руководства (README.md и служебные файлы не считаются)."""
+    return any(p.name.lower() != "readme.md" and not p.name.startswith("_") for p in KB.glob("*.md"))
+
+
 def pytest_collection_modifyitems(config, items):
-    if any(KB.glob("*.md")):
+    if _has_guides():
         return
     skip = pytest.mark.skip(reason="нет файлов в knowledge_base/ (внутренние документы не хранятся в репозитории)")
     for item in items:
